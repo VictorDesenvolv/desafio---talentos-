@@ -121,3 +121,7 @@ src/
 - **Internacionalização** — Suporte a múltiplos idiomas com i18next.
 - **E2E tests** — Testes end-to-end com Playwright cobrindo fluxos críticos (login → transferência → logout).
 - **CI/CD** — Pipeline automatizado com lint, type-check, testes e deploy via GitHub Actions.
+
+## Link público da aplicação
+
+-  **Deply Vercell** — https://desafio-talentos.vercel.app/login
