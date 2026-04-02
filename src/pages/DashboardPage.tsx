@@ -78,7 +78,6 @@ export default function DashboardPage() {
 
   return (
     <div className="pb-20">
-      {/* ─── Conta Section ─── */}
       <section className="px-5 pt-6 pb-4">
         <div className="flex items-center justify-between mb-2">
           <h2 className="text-lg font-semibold text-nu-text">Conta</h2>
@@ -98,7 +97,6 @@ export default function DashboardPage() {
           )}
         </button>
 
-        {/* Quick Actions - Nubank style horizontal scroll */}
         <div
           className="flex gap-4 overflow-x-auto pb-2 -mx-1 px-1"
           style={{ scrollbarWidth: "none" }}
@@ -117,7 +115,6 @@ export default function DashboardPage() {
 
       <div className="h-[1px] bg-nu-border mx-5" />
 
-      {/* ─── Meus Cartões ─── */}
       <section className="px-5 py-4">
         <button className="flex items-center gap-2 w-full text-left">
           <CreditCard className="w-4 h-4 text-nu-text-secondary" />
@@ -128,7 +125,6 @@ export default function DashboardPage() {
 
       <div className="h-[1px] bg-nu-border mx-5" />
 
-      {/* ─── Banners Carousel ─── */}
       <section className="py-4">
         <div
           className="flex gap-3 overflow-x-auto px-5 pb-2"
@@ -157,7 +153,6 @@ export default function DashboardPage() {
 
       <div className="h-[1px] bg-nu-border mx-5" />
 
-      {/* ─── Cartão de Crédito Section ─── */}
       <section className="px-5 py-5">
         <div className="flex items-center justify-between mb-2">
           <div className="flex items-center gap-2">
@@ -180,7 +175,6 @@ export default function DashboardPage() {
 
       <div className="h-[1px] bg-nu-border mx-5" />
 
-      {/* ─── Últimas Transações ─── */}
       <section className="px-5 py-5">
         <div className="flex items-center justify-between mb-3">
           <h2 className="text-lg font-semibold text-nu-text">
@@ -208,7 +202,6 @@ export default function DashboardPage() {
 
       <div className="h-[1px] bg-nu-border mx-5" />
 
-      {/* ─── Descubra mais ─── */}
       <section className="py-5">
         <h2 className="text-lg font-semibold text-nu-text px-5 mb-4">
           Descubra mais

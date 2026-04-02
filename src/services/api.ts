@@ -6,8 +6,6 @@ const api = axios.create({
   timeout: 5000,
 })
 
-// ── Mock data ──────────────────────────────────────────────
-
 const MOCK_TRANSACTIONS: Transaction[] = [
   {
     id: '1',
@@ -91,8 +89,6 @@ const MOCK_TRANSACTIONS: Transaction[] = [
   },
 ]
 
-// ── Mock delay helper ──────────────────────────────────────
-
 function delay(ms: number) {
   return new Promise((resolve) => setTimeout(resolve, ms))
 }
@@ -108,8 +104,6 @@ const MOCK_AUTH_RESPONSE: AuthResponse = {
   balance: 12420.38,
 }
 
-// ── Mock API functions ─────────────────────────────────────
-
 export async function verifyCpfRequest(cpf: string) {
   await delay(500)
 
@@ -123,7 +117,6 @@ export async function verifyCpfRequest(cpf: string) {
 export async function loginRequest(payload: LoginPayload): Promise<AuthResponse> {
   await delay(800)
 
-  // Mock: accept CPF 12345678900 with any password
   if (payload.cpf.replace(/\D/g, '') === '12345678900') {
     return MOCK_AUTH_RESPONSE
   }

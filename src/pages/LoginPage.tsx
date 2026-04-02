@@ -74,18 +74,11 @@ export default function LoginPage() {
 
   return (
     <PhoneShell>
-      <div
-        className="flex flex-col bg-nu-purple md:h-full"
-        style={{ minHeight: "100dvh" }}
-      >
-        {/* Purple header with logo */}
+      <div className="flex flex-col bg-nu-purple md:h-full">
         <div className="flex flex-col items-center px-6 pb-10 pt-14 md:pt-16">
-          <span className="text-[42px] font-black leading-none tracking-tight text-white">
-            nu
-          </span>
+          <img src="/logo.svg" alt="MB" className="h-14" />
         </div>
 
-        {/* White content area */}
         <div className="flex flex-1 flex-col rounded-t-[32px] bg-white px-6 pb-6 pt-8">
           {step === "cpf" ? (
             <div className="flex flex-1 flex-col">

@@ -140,7 +140,6 @@ export default function TransferPage() {
 
   return (
     <div className="pb-24">
-      {/* Header */}
       <div className="flex items-center gap-3 px-5 py-4 border-b border-nu-border">
         <button
           onClick={() => navigate("/")}
@@ -159,10 +158,8 @@ export default function TransferPage() {
         </div>
       </div>
 
-      {/* Form */}
       <div className="px-5 pt-6">
         <form onSubmit={handleSubmit(onSubmit)} className="space-y-5">
-          {/* Recipient */}
           <div className="space-y-1.5">
             <label className="text-sm font-medium text-nu-text-secondary">
               Nome do destinatário
@@ -180,7 +177,6 @@ export default function TransferPage() {
             )}
           </div>
 
-          {/* CPF */}
           <div className="space-y-1.5">
             <label className="text-sm font-medium text-nu-text-secondary">
               CPF do destinatário
@@ -204,7 +200,6 @@ export default function TransferPage() {
             )}
           </div>
 
-          {/* Amount */}
           <div className="space-y-1.5">
             <label className="text-sm font-medium text-nu-text-secondary">
               Valor
@@ -237,7 +232,6 @@ export default function TransferPage() {
             )}
           </div>
 
-          {/* Description */}
           <div className="space-y-1.5">
             <label className="text-sm font-medium text-nu-text-secondary">
               Descrição (opcional)
@@ -250,7 +244,6 @@ export default function TransferPage() {
             />
           </div>
 
-          {/* Summary */}
           {parsedAmount > 0 && (
             <div className="bg-nu-bg-surface rounded-xl p-4 space-y-2">
               <p className="text-[11px] text-nu-text-secondary uppercase tracking-wider font-semibold">
@@ -277,7 +270,6 @@ export default function TransferPage() {
             </div>
           )}
 
-          {/* Error */}
           {mutation.isError && (
             <div className="p-3 rounded-lg bg-red-50 border border-red-100">
               <p className="text-sm text-nu-red font-medium">
@@ -288,7 +280,6 @@ export default function TransferPage() {
             </div>
           )}
 
-          {/* Submit */}
           <button
             type="submit"
             disabled={

@@ -23,7 +23,6 @@ function createWrapper() {
   };
 }
 
-// Mock react-router-dom navigate
 const mockNavigate = vi.fn();
 vi.mock("react-router-dom", async () => {
   const actual = await vi.importActual("react-router-dom");
@@ -93,7 +92,6 @@ describe("LoginPage", () => {
       expect(mockNavigate).toHaveBeenCalledWith("/");
     });
 
-    // Check store was updated
     const state = useAuthStore.getState();
     expect(state.isAuthenticated).toBe(true);
     expect(state.user?.name).toBe("Victor Silva");
